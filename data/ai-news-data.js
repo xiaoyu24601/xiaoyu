@@ -1,9 +1,9 @@
 export const aiNewsMeta = {
-  "generatedAt": "2026-12-01T16:01:06.994Z",
-  "updateLabel": "2026/12/2 00:01:06",
+  "generatedAt": "2026-12-02T21:37:03.665Z",
+  "updateLabel": "2026/12/3 05:37:03",
   "sourceCount": 5,
   "itemCount": 24,
-  "repoCount": 28
+  "repoCount": 50
 };
 
 export const aiNewsSources = [
@@ -39,17 +39,43 @@ export const aiNewsSources = [
 
 export const aiNewsItems = [
   {
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
     "source": "Hugging Face Blog",
     "category": "智能体",
-    "date": "2026-12-01",
-    "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "date": "2026-12-02",
+    "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
     "tags": [
-      "智能体",
-      "研究"
+      "智能体"
     ],
-    "score": 82
+    "score": 86
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-12-02",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "tags": [
+      "模型技术",
+      "研究",
+      "模型"
+    ],
+    "score": 84
+  },
+  {
+    "title": "A new form of memory helps robots learn complex skills",
+    "source": "MIT News AI",
+    "category": "模型技术",
+    "date": "2026-12-01",
+    "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 74
   },
   {
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -62,7 +88,7 @@ export const aiNewsItems = [
       "开源项目",
       "开源"
     ],
-    "score": 78
+    "score": 73
   },
   {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -75,7 +101,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 76
+    "score": 71
   },
   {
     "title": "Netomi unlocks the agentic web for the enterprise",
@@ -87,7 +113,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 73
+    "score": 68
   },
   {
     "title": "A new model helps AI and humans team up effectively",
@@ -101,7 +127,7 @@ export const aiNewsItems = [
       "研究",
       "模型"
     ],
-    "score": 73
+    "score": 68
   },
   {
     "title": "Verifiable Social Reasoning for LLM Assistants",
@@ -114,7 +140,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 69
+    "score": 64
   },
   {
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -126,7 +152,7 @@ export const aiNewsItems = [
     "tags": [
       "研究进展"
     ],
-    "score": 66
+    "score": 61
   },
   {
     "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -138,7 +164,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 66
+    "score": 61
   },
   {
     "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -147,57 +173,6 @@ export const aiNewsItems = [
     "date": "2026-11-23",
     "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "tags": [
-      "智能体"
-    ],
-    "score": 59
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "source": "OpenAI News",
-    "category": "AI 编程",
-    "date": "2026-11-24",
-    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "tags": [
-      "AI 编程",
-      "研究",
-      "模型"
-    ],
-    "score": 58
-  },
-  {
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "source": "Hugging Face Blog",
-    "category": "模型技术",
-    "date": "2026-11-25",
-    "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "tags": [
-      "模型技术"
-    ],
-    "score": 54
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "source": "OpenAI News",
-    "category": "模型技术",
-    "date": "2026-11-24",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
-    "score": 54
-  },
-  {
-    "title": "How to build and maintain an agentic evaluation",
-    "source": "Hugging Face Blog",
-    "category": "智能体",
-    "date": "2026-11-23",
-    "summary": "How to build and maintain an agentic evaluation",
-    "url": "https://huggingface.co/blog/agentic-evals",
     "tags": [
       "智能体"
     ],
@@ -216,67 +191,18 @@ export const aiNewsItems = [
     "score": 54
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI News",
-    "category": "智能体",
-    "date": "2026-11-24",
-    "summary": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "tags": [
-      "智能体"
-    ],
-    "score": 52
-  },
-  {
-    "title": "Perplexity and Intelligence",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI News",
     "category": "AI 编程",
-    "date": "2026-11-22",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "url": "https://openai.com/index/perplexity-and-intelligence",
+    "date": "2026-11-24",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "tags": [
       "AI 编程",
-      "开发者",
+      "研究",
       "模型"
     ],
-    "score": 52
-  },
-  {
-    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-    "source": "MIT News AI",
-    "category": "智能体",
-    "date": "2026-11-24",
-    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-    "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-    "tags": [
-      "智能体"
-    ],
-    "score": 51
-  },
-  {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "source": "OpenAI News",
-    "category": "智能体",
-    "date": "2026-11-23",
-    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "tags": [
-      "智能体"
-    ],
-    "score": 51
-  },
-  {
-    "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-    "source": "MIT News AI",
-    "category": "模型技术",
-    "date": "2026-11-23",
-    "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-    "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
-    "score": 51
+    "score": 53
   },
   {
     "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
@@ -292,28 +218,78 @@ export const aiNewsItems = [
     "score": 50
   },
   {
-    "title": "Searching for distant planets with Astra",
-    "source": "OpenAI News",
-    "category": "AI 编程",
-    "date": "2026-11-24",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "source": "Hugging Face Blog",
+    "category": "模型技术",
+    "date": "2026-11-25",
+    "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
     "tags": [
-      "AI 编程"
+      "模型技术"
     ],
-    "score": 48
+    "score": 49
   },
   {
-    "title": "Agentic cheminformatics with Google Antigravity",
-    "source": "Google DeepMind",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-11-24",
+    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 49
+  },
+  {
+    "title": "How to build and maintain an agentic evaluation",
+    "source": "Hugging Face Blog",
     "category": "智能体",
-    "date": "2026-11-03",
-    "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+    "date": "2026-11-23",
+    "summary": "How to build and maintain an agentic evaluation",
+    "url": "https://huggingface.co/blog/agentic-evals",
     "tags": [
       "智能体"
     ],
-    "score": 48
+    "score": 49
+  },
+  {
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI News",
+    "category": "智能体",
+    "date": "2026-11-24",
+    "summary": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "tags": [
+      "智能体"
+    ],
+    "score": 47
+  },
+  {
+    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+    "source": "MIT News AI",
+    "category": "智能体",
+    "date": "2026-11-24",
+    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
+    "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+    "tags": [
+      "智能体"
+    ],
+    "score": 46
+  },
+  {
+    "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
+    "source": "MIT News AI",
+    "category": "模型技术",
+    "date": "2026-11-23",
+    "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
+    "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 46
   },
   {
     "title": "Opening the datasets behind our AI weather models",
@@ -340,19 +316,56 @@ export const aiNewsItems = [
       "模型"
     ],
     "score": 44
+  },
+  {
+    "title": "Bringing foundational models to the front lines of TB screening",
+    "source": "Google Research",
+    "category": "模型技术",
+    "date": "2026-10-23",
+    "summary": "Generative AI",
+    "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 44
+  },
+  {
+    "title": "Searching for distant planets with Astra",
+    "source": "OpenAI News",
+    "category": "AI 编程",
+    "date": "2026-11-24",
+    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "tags": [
+      "AI 编程"
+    ],
+    "score": 43
   }
 ];
 
 export const aiRepoRadar = {
   "hot": [
     {
+      "name": "ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "stars": 194683,
+      "forks": 106933,
+      "language": "Rust",
+      "updatedAt": "2026-11-29",
+      "topics": [],
+      "heatScore": 5511,
+      "trendScore": 28462
+    },
+    {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 267465,
-      "forks": 60853,
+      "stars": 267781,
+      "forks": 60986,
       "language": "Python",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "topics": [
         "ai",
         "ai-agent",
@@ -360,17 +373,17 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4703,
-      "trendScore": 20231
+      "heatScore": 4711,
+      "trendScore": 20226
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 314255,
-      "forks": 46109,
+      "stars": 315252,
+      "forks": 46207,
       "language": "JavaScript",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -378,15 +391,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4680,
-      "trendScore": 26881
+      "heatScore": 4693,
+      "trendScore": 26876
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 331464,
-      "forks": 29562,
+      "stars": 331352,
+      "forks": 29653,
       "language": "Shell",
       "updatedAt": "2026-11-28",
       "topics": [
@@ -396,17 +409,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4300,
-      "trendScore": 20819
+      "heatScore": 4302,
+      "trendScore": 20770
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 212737,
-      "forks": 61720,
+      "stars": 212879,
+      "forks": 61735,
       "language": "TypeScript",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "topics": [
         "ai",
         "apis",
@@ -414,15 +427,27 @@ export const aiRepoRadar = {
         "cli",
         "data-flow"
       ],
-      "heatScore": 4185,
-      "trendScore": 7982
+      "heatScore": 4187,
+      "trendScore": 7984
+    },
+    {
+      "name": "anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "url": "https://github.com/anomalyco/opencode",
+      "stars": 230673,
+      "forks": 31506,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-02",
+      "topics": [],
+      "heatScore": 3357,
+      "trendScore": 12241
     },
     {
       "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "stars": 144951,
-      "forks": 34609,
+      "stars": 144978,
+      "forks": 34602,
       "language": "Unknown",
       "updatedAt": "2026-10-12",
       "topics": [
@@ -433,16 +458,16 @@ export const aiRepoRadar = {
         "cursor"
       ],
       "heatScore": 2603,
-      "trendScore": 6876
+      "trendScore": 6868
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 214257,
-      "forks": 11407,
+      "stars": 215303,
+      "forks": 11480,
       "language": "TypeScript",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "topics": [
         "ai",
         "ai-agents",
@@ -450,53 +475,29 @@ export const aiRepoRadar = {
         "ai-scraping",
         "ai-search"
       ],
-      "heatScore": 2523,
-      "trendScore": 6196
-    },
-    {
-      "name": "langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "url": "https://github.com/langgenius/dify",
-      "stars": 162231,
-      "forks": 25619,
-      "language": "Python",
-      "updatedAt": "2026-12-01",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai"
-      ],
-      "heatScore": 2476,
-      "trendScore": 5359
-    },
-    {
-      "name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 202722,
-      "forks": 11593,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-22",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin"
-      ],
-      "heatScore": 2414,
-      "trendScore": 27595
+      "heatScore": 2536,
+      "trendScore": 6221
     }
   ],
   "rising": [
     {
+      "name": "ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "stars": 194683,
+      "forks": 106933,
+      "language": "Rust",
+      "updatedAt": "2026-11-29",
+      "topics": [],
+      "heatScore": 5511,
+      "trendScore": 28462
+    },
+    {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 202722,
-      "forks": 11593,
+      "stars": 203609,
+      "forks": 11668,
       "language": "JavaScript",
       "updatedAt": "2026-11-22",
       "topics": [
@@ -506,17 +507,17 @@ export const aiRepoRadar = {
         "claude-code",
         "claude-code-plugin"
       ],
-      "heatScore": 2414,
-      "trendScore": 27595
+      "heatScore": 2425,
+      "trendScore": 27530
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 314255,
-      "forks": 46109,
+      "stars": 315252,
+      "forks": 46207,
       "language": "JavaScript",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -524,15 +525,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4680,
-      "trendScore": 26881
+      "heatScore": 4693,
+      "trendScore": 26876
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 331464,
-      "forks": 29562,
+      "stars": 331352,
+      "forks": 29653,
       "language": "Shell",
       "updatedAt": "2026-11-28",
       "topics": [
@@ -542,17 +543,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4300,
-      "trendScore": 20819
+      "heatScore": 4302,
+      "trendScore": 20770
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 267465,
-      "forks": 60853,
+      "stars": 267781,
+      "forks": 60986,
       "language": "Python",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "topics": [
         "ai",
         "ai-agent",
@@ -560,17 +561,17 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4703,
-      "trendScore": 20231
+      "heatScore": 4711,
+      "trendScore": 20226
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 155756,
-      "forks": 14987,
+      "stars": 156282,
+      "forks": 15028,
       "language": "Python",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-02",
       "topics": [
         "ai-agents",
         "antigravity",
@@ -578,90 +579,73 @@ export const aiRepoRadar = {
         "claude-code",
         "code-analysis"
       ],
-      "heatScore": 2057,
-      "trendScore": 16046
+      "heatScore": 2064,
+      "trendScore": 16025
     },
     {
-      "name": "JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 124168,
-      "forks": 7277,
-      "language": "Go",
-      "updatedAt": "2026-11-30",
-      "topics": [
-        "ai",
-        "anthropic",
-        "caveman",
-        "claude",
-        "claude-code"
-      ],
-      "heatScore": 1484,
-      "trendScore": 12313
-    },
-    {
-      "name": "paperclipai/paperclip",
-      "description": "The open-source app everyone uses to manage agents at work",
-      "url": "https://github.com/paperclipai/paperclip",
-      "stars": 118640,
-      "forks": 19762,
+      "name": "garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "url": "https://github.com/garrytan/gstack",
+      "stars": 143274,
+      "forks": 21140,
       "language": "TypeScript",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "topics": [
-        "acpx",
-        "agent-orchestration",
         "agent-skills",
-        "agentic-ai",
-        "ai-agents"
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
       ],
-      "heatScore": 1845,
-      "trendScore": 11972
+      "heatScore": 2137,
+      "trendScore": 14235
     },
     {
-      "name": "addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 121792,
-      "forks": 12671,
-      "language": "JavaScript",
-      "updatedAt": "2026-11-24",
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 131234,
+      "forks": 14431,
+      "language": "Unknown",
+      "updatedAt": "2026-12-02",
       "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor"
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma"
       ],
-      "heatScore": 1640,
-      "trendScore": 10760
+      "heatScore": 1793,
+      "trendScore": 13447
     }
   ]
 };
 
 export const aiNewsSummaries = {
   "daily": {
-    "count": 1,
+    "count": 2,
     "topCategory": "智能体",
     "topItems": [
-      "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
+      "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "The demand for frontier intelligence"
     ]
   },
   "weekly": {
     "count": 9,
     "topCategory": "模型技术",
     "topItems": [
-      "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "State of Open Source on Hugging Face: Fall 2026",
-      "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "The demand for frontier intelligence",
+      "A new form of memory helps robots learn complex skills"
     ]
   },
   "monthly": {
-    "count": 23,
-    "topCategory": "智能体",
+    "count": 22,
+    "topCategory": "模型技术",
     "topItems": [
-      "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "State of Open Source on Hugging Face: Fall 2026",
-      "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "The demand for frontier intelligence",
+      "A new form of memory helps robots learn complex skills"
     ]
   }
 };
