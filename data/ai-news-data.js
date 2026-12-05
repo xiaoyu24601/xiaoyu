@@ -1,6 +1,6 @@
 export const aiNewsMeta = {
-  "generatedAt": "2026-12-04T01:02:47.831Z",
-  "updateLabel": "2026/12/4 09:02:47",
+  "generatedAt": "2026-12-05T07:41:47.626Z",
+  "updateLabel": "2026/12/5 15:41:47",
   "sourceCount": 5,
   "itemCount": 23,
   "repoCount": 50
@@ -39,6 +39,19 @@ export const aiNewsSources = [
 
 export const aiNewsItems = [
   {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "source": "Google Research",
+    "category": "模型技术",
+    "date": "2026-12-04",
+    "summary": "General Science",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 90
+  },
+  {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
     "source": "Google Research",
     "category": "AI 编程",
@@ -50,7 +63,20 @@ export const aiNewsItems = [
       "开发者",
       "模型"
     ],
-    "score": 91
+    "score": 86
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "source": "Hugging Face Blog",
+    "category": "模型技术",
+    "date": "2026-12-04",
+    "summary": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 80
   },
   {
     "title": "Momentic builds software tests that adapt as products change",
@@ -62,7 +88,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 82
+    "score": 77
   },
   {
     "title": "The demand for frontier intelligence",
@@ -76,7 +102,7 @@ export const aiNewsItems = [
       "研究",
       "模型"
     ],
-    "score": 80
+    "score": 75
   },
   {
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -89,7 +115,19 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 79
+    "score": 74
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "source": "OpenAI News",
+    "category": "AI 编程",
+    "date": "2026-12-04",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "tags": [
+      "AI 编程"
+    ],
+    "score": 73
   },
   {
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -101,7 +139,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 77
+    "score": 72
   },
   {
     "title": "How we measure alignment",
@@ -113,7 +151,7 @@ export const aiNewsItems = [
     "tags": [
       "实用技能"
     ],
-    "score": 76
+    "score": 71
   },
   {
     "title": "A new form of memory helps robots learn complex skills",
@@ -126,7 +164,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 70
+    "score": 65
   },
   {
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -139,7 +177,7 @@ export const aiNewsItems = [
       "开源项目",
       "开源"
     ],
-    "score": 68
+    "score": 63
   },
   {
     "title": "Evaluating agents entirely on the Hub",
@@ -151,7 +189,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 68
+    "score": 63
   },
   {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -164,19 +202,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 67
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "source": "OpenAI News",
-    "category": "智能体",
-    "date": "2026-11-30",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "tags": [
-      "智能体"
-    ],
-    "score": 64
+    "score": 62
   },
   {
     "title": "A new model helps AI and humans team up effectively",
@@ -190,7 +216,7 @@ export const aiNewsItems = [
       "研究",
       "模型"
     ],
-    "score": 63
+    "score": 58
   },
   {
     "title": "Verifiable Social Reasoning for LLM Assistants",
@@ -203,19 +229,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 59
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "source": "Hugging Face Blog",
-    "category": "研究进展",
-    "date": "2026-11-26",
-    "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "tags": [
-      "研究进展"
-    ],
-    "score": 56
+    "score": 54
   },
   {
     "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
@@ -230,19 +244,6 @@ export const aiNewsItems = [
     "score": 54
   },
   {
-    "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-    "source": "Google Research",
-    "category": "模型技术",
-    "date": "2026-10-27",
-    "summary": "Education Innovation",
-    "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
-    "score": 50
-  },
-  {
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "source": "Google DeepMind",
     "category": "智能体",
@@ -252,7 +253,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 49
+    "score": 48
   },
   {
     "title": "Opening the datasets behind our AI weather models",
@@ -279,18 +280,6 @@ export const aiNewsItems = [
       "模型"
     ],
     "score": 44
-  },
-  {
-    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-    "source": "MIT News AI",
-    "category": "智能体",
-    "date": "2026-11-24",
-    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-    "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-    "tags": [
-      "智能体"
-    ],
-    "score": 42
   },
   {
     "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
@@ -320,6 +309,18 @@ export const aiNewsItems = [
     "score": 40
   },
   {
+    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+    "source": "MIT News AI",
+    "category": "智能体",
+    "date": "2026-11-24",
+    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
+    "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+    "tags": [
+      "智能体"
+    ],
+    "score": 36
+  },
+  {
     "title": "New approach enables physically consistent AI models of chaotic systems",
     "source": "MIT News AI",
     "category": "模型技术",
@@ -340,22 +341,22 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194669,
-      "forks": 106909,
+      "stars": 194649,
+      "forks": 106875,
       "language": "Rust",
       "updatedAt": "2026-11-29",
       "topics": [],
-      "heatScore": 5510,
-      "trendScore": 28376
+      "heatScore": 5509,
+      "trendScore": 28280
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 268097,
-      "forks": 61075,
+      "stars": 268413,
+      "forks": 61164,
       "language": "Python",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [
         "ai",
         "ai-agent",
@@ -363,15 +364,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4717,
-      "trendScore": 20230
+      "heatScore": 4723,
+      "trendScore": 20224
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 315956,
-      "forks": 46296,
+      "stars": 316721,
+      "forks": 46381,
       "language": "JavaScript",
       "updatedAt": "2026-12-01",
       "topics": [
@@ -381,15 +382,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4703,
-      "trendScore": 26855
+      "heatScore": 4713,
+      "trendScore": 26829
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 332262,
-      "forks": 29728,
+      "stars": 332972,
+      "forks": 29844,
       "language": "Shell",
       "updatedAt": "2026-11-28",
       "topics": [
@@ -399,17 +400,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4314,
-      "trendScore": 20778
+      "heatScore": 4325,
+      "trendScore": 20773
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 213040,
-      "forks": 61741,
+      "stars": 213135,
+      "forks": 61754,
       "language": "TypeScript",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [
         "ai",
         "apis",
@@ -417,17 +418,17 @@ export const aiRepoRadar = {
         "cli",
         "data-flow"
       ],
-      "heatScore": 4188,
-      "trendScore": 7984
+      "heatScore": 4190,
+      "trendScore": 7986
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188271,
-      "forks": 45807,
+      "stars": 188279,
+      "forks": 45813,
       "language": "Python",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [
         "agentic-ai",
         "agents",
@@ -436,26 +437,26 @@ export const aiRepoRadar = {
         "artificial-intelligence"
       ],
       "heatScore": 3410,
-      "trendScore": 7731
+      "trendScore": 7728
     },
     {
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 230887,
-      "forks": 31542,
+      "stars": 231111,
+      "forks": 31580,
       "language": "TypeScript",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [],
-      "heatScore": 3360,
-      "trendScore": 12232
+      "heatScore": 3364,
+      "trendScore": 12225
     },
     {
       "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "stars": 145010,
-      "forks": 34602,
+      "stars": 145030,
+      "forks": 34597,
       "language": "Unknown",
       "updatedAt": "2026-10-12",
       "topics": [
@@ -466,7 +467,7 @@ export const aiRepoRadar = {
         "cursor"
       ],
       "heatScore": 2604,
-      "trendScore": 6862
+      "trendScore": 6854
     }
   ],
   "rising": [
@@ -474,20 +475,20 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194669,
-      "forks": 106909,
+      "stars": 194649,
+      "forks": 106875,
       "language": "Rust",
       "updatedAt": "2026-11-29",
       "topics": [],
-      "heatScore": 5510,
-      "trendScore": 28376
+      "heatScore": 5509,
+      "trendScore": 28280
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 204310,
-      "forks": 11730,
+      "stars": 205015,
+      "forks": 11792,
       "language": "JavaScript",
       "updatedAt": "2026-11-22",
       "topics": [
@@ -497,15 +498,15 @@ export const aiRepoRadar = {
         "claude-code",
         "claude-code-plugin"
       ],
-      "heatScore": 2434,
-      "trendScore": 27454
+      "heatScore": 2443,
+      "trendScore": 27360
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 315956,
-      "forks": 46296,
+      "stars": 316721,
+      "forks": 46381,
       "language": "JavaScript",
       "updatedAt": "2026-12-01",
       "topics": [
@@ -515,15 +516,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4703,
-      "trendScore": 26855
+      "heatScore": 4713,
+      "trendScore": 26829
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 332262,
-      "forks": 29728,
+      "stars": 332972,
+      "forks": 29844,
       "language": "Shell",
       "updatedAt": "2026-11-28",
       "topics": [
@@ -533,17 +534,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4314,
-      "trendScore": 20778
+      "heatScore": 4325,
+      "trendScore": 20773
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 268097,
-      "forks": 61075,
+      "stars": 268413,
+      "forks": 61164,
       "language": "Python",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [
         "ai",
         "ai-agent",
@@ -551,15 +552,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4717,
-      "trendScore": 20230
+      "heatScore": 4723,
+      "trendScore": 20224
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 156705,
-      "forks": 15071,
+      "stars": 157199,
+      "forks": 15119,
       "language": "Python",
       "updatedAt": "2026-12-03",
       "topics": [
@@ -569,17 +570,17 @@ export const aiRepoRadar = {
         "claude-code",
         "code-analysis"
       ],
-      "heatScore": 2069,
-      "trendScore": 16001
+      "heatScore": 2076,
+      "trendScore": 15978
     },
     {
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 143386,
-      "forks": 21188,
+      "stars": 142544,
+      "forks": 21224,
       "language": "TypeScript",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -587,15 +588,15 @@ export const aiRepoRadar = {
         "code-review",
         "codex"
       ],
-      "heatScore": 2140,
-      "trendScore": 14197
+      "heatScore": 2133,
+      "trendScore": 14073
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 132176,
-      "forks": 14521,
+      "stars": 133778,
+      "forks": 14671,
       "language": "Unknown",
       "updatedAt": "2026-12-02",
       "topics": [
@@ -605,8 +606,8 @@ export const aiRepoRadar = {
         "design-tokens",
         "figma"
       ],
-      "heatScore": 1806,
-      "trendScore": 13487
+      "heatScore": 1827,
+      "trendScore": 13585
     }
   ]
 };
@@ -618,21 +619,21 @@ export const aiNewsSummaries = {
     "topItems": []
   },
   "weekly": {
-    "count": 12,
+    "count": 13,
     "topCategory": "模型技术",
     "topItems": [
+      "Commitment tuning: Training reasoning models without annotated rationales",
       "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "Momentic builds software tests that adapt as products change",
-      "The demand for frontier intelligence"
+      "Ash: a leading Physical AI model built for the edge"
     ]
   },
   "monthly": {
-    "count": 21,
+    "count": 22,
     "topCategory": "模型技术",
     "topItems": [
+      "Commitment tuning: Training reasoning models without annotated rationales",
       "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "Momentic builds software tests that adapt as products change",
-      "The demand for frontier intelligence"
+      "Ash: a leading Physical AI model built for the edge"
     ]
   }
 };
