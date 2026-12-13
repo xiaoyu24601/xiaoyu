@@ -1,6 +1,6 @@
 export const aiNewsMeta = {
-  "generatedAt": "2026-12-12T14:45:08.203Z",
-  "updateLabel": "2026/12/12 22:45:08",
+  "generatedAt": "2026-12-13T13:25:01.557Z",
+  "updateLabel": "2026/12/13 21:25:01",
   "sourceCount": 5,
   "itemCount": 20,
   "repoCount": 50
@@ -49,7 +49,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 75
+    "score": 71
   },
   {
     "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -61,7 +61,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 75
+    "score": 71
   },
   {
     "title": "Introducing GPT‑6.3 Astra",
@@ -74,7 +74,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 73
+    "score": 69
   },
   {
     "title": "The Open Data Behind Nemotron Models",
@@ -87,7 +87,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 73
+    "score": 69
   },
   {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -100,7 +100,7 @@ export const aiNewsItems = [
       "智能体",
       "研究"
     ],
-    "score": 73
+    "score": 69
   },
   {
     "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
@@ -112,7 +112,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 72
+    "score": 68
   },
   {
     "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
@@ -125,7 +125,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 72
+    "score": 68
   },
   {
     "title": "Accelerating Color’s beta development with open models",
@@ -138,7 +138,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 70
+    "score": 66
   },
   {
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -151,7 +151,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 69
+    "score": 65
   },
   {
     "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
@@ -164,7 +164,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 67
+    "score": 63
   },
   {
     "title": "How much water and electricity does AI use?",
@@ -177,7 +177,7 @@ export const aiNewsItems = [
       "AI 编程",
       "研究"
     ],
-    "score": 66
+    "score": 62
   },
   {
     "title": "Designing deep-learning models that require less memory and power when deployed",
@@ -190,7 +190,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 65
+    "score": 61
   },
   {
     "title": "A better way to identify unknown molecules",
@@ -203,7 +203,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 64
+    "score": 60
   },
   {
     "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -215,7 +215,7 @@ export const aiNewsItems = [
     "tags": [
       "AI 编程"
     ],
-    "score": 63
+    "score": 59
   },
   {
     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -227,7 +227,7 @@ export const aiNewsItems = [
     "tags": [
       "AI 编程"
     ],
-    "score": 61
+    "score": 58
   },
   {
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -240,7 +240,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 61
+    "score": 57
   },
   {
     "title": "Millennium expands access to OpenAI models and expertise",
@@ -253,7 +253,7 @@ export const aiNewsItems = [
       "AI 编程",
       "模型"
     ],
-    "score": 57
+    "score": 53
   },
   {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -267,7 +267,7 @@ export const aiNewsItems = [
       "开发者",
       "模型"
     ],
-    "score": 57
+    "score": 53
   },
   {
     "title": "Verifiable Social Reasoning for LLM Assistants",
@@ -302,20 +302,20 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194598,
-      "forks": 106749,
+      "stars": 194551,
+      "forks": 106727,
       "language": "Rust",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [],
-      "heatScore": 5504,
-      "trendScore": 27762
+      "heatScore": 5503,
+      "trendScore": 27693
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 321616,
-      "forks": 47069,
+      "stars": 322154,
+      "forks": 47145,
       "language": "JavaScript",
       "updatedAt": "2026-12-10",
       "topics": [
@@ -325,17 +325,17 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4785,
-      "trendScore": 26742
+      "heatScore": 4793,
+      "trendScore": 26723
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 270908,
-      "forks": 61935,
+      "stars": 271405,
+      "forks": 62266,
       "language": "Python",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "ai",
         "ai-agent",
@@ -343,15 +343,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4774,
-      "trendScore": 20279
+      "heatScore": 4790,
+      "trendScore": 20322
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 336719,
-      "forks": 30051,
+      "stars": 337090,
+      "forks": 30093,
       "language": "Shell",
       "updatedAt": "2026-12-12",
       "topics": [
@@ -361,17 +361,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4369,
-      "trendScore": 20683
+      "heatScore": 4374,
+      "trendScore": 20667
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 213926,
-      "forks": 61825,
+      "stars": 214025,
+      "forks": 61842,
       "language": "TypeScript",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "ai",
         "apis",
@@ -379,17 +379,17 @@ export const aiRepoRadar = {
         "cli",
         "data-flow"
       ],
-      "heatScore": 4200,
-      "trendScore": 7990
+      "heatScore": 4202,
+      "trendScore": 7992
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188471,
-      "forks": 45792,
+      "stars": 188487,
+      "forks": 45794,
       "language": "Python",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -398,26 +398,26 @@ export const aiRepoRadar = {
         "ai-agent-builder"
       ],
       "heatScore": 3411,
-      "trendScore": 7713
+      "trendScore": 7712
     },
     {
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 232595,
-      "forks": 31890,
-      "language": "TypeScript",
-      "updatedAt": "2026-12-12",
+      "stars": 232746,
+      "forks": 31917,
+      "language": "Rust",
+      "updatedAt": "2026-12-13",
       "topics": [],
-      "heatScore": 3389,
-      "trendScore": 12211
+      "heatScore": 3391,
+      "trendScore": 12208
     },
     {
       "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "stars": 145137,
-      "forks": 34574,
+      "stars": 145145,
+      "forks": 34571,
       "language": "Unknown",
       "updatedAt": "2026-10-12",
       "topics": [
@@ -428,7 +428,7 @@ export const aiRepoRadar = {
         "cursor"
       ],
       "heatScore": 2604,
-      "trendScore": 6809
+      "trendScore": 6803
     }
   ],
   "rising": [
@@ -436,22 +436,22 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194598,
-      "forks": 106749,
+      "stars": 194551,
+      "forks": 106727,
       "language": "Rust",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [],
-      "heatScore": 5504,
-      "trendScore": 27762
+      "heatScore": 5503,
+      "trendScore": 27693
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 210102,
-      "forks": 12345,
+      "stars": 211314,
+      "forks": 12639,
       "language": "JavaScript",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -459,15 +459,15 @@ export const aiRepoRadar = {
         "claude-code",
         "claude-code-plugin"
       ],
-      "heatScore": 2513,
-      "trendScore": 26998
+      "heatScore": 2534,
+      "trendScore": 27044
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 321616,
-      "forks": 47069,
+      "stars": 322154,
+      "forks": 47145,
       "language": "JavaScript",
       "updatedAt": "2026-12-10",
       "topics": [
@@ -477,15 +477,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4785,
-      "trendScore": 26742
+      "heatScore": 4793,
+      "trendScore": 26723
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 336719,
-      "forks": 30051,
+      "stars": 337090,
+      "forks": 30093,
       "language": "Shell",
       "updatedAt": "2026-12-12",
       "topics": [
@@ -495,17 +495,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4369,
-      "trendScore": 20683
+      "heatScore": 4374,
+      "trendScore": 20667
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 270908,
-      "forks": 61935,
+      "stars": 271405,
+      "forks": 62266,
       "language": "Python",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "ai",
         "ai-agent",
@@ -513,15 +513,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4774,
-      "trendScore": 20279
+      "heatScore": 4790,
+      "trendScore": 20322
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 160128,
-      "forks": 15435,
+      "stars": 160442,
+      "forks": 15473,
       "language": "Python",
       "updatedAt": "2026-12-12",
       "topics": [
@@ -531,17 +531,17 @@ export const aiRepoRadar = {
         "claude-code",
         "code-analysis"
       ],
-      "heatScore": 2116,
-      "trendScore": 15860
+      "heatScore": 2120,
+      "trendScore": 15839
     },
     {
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 143716,
-      "forks": 21345,
+      "stars": 143843,
+      "forks": 21360,
       "language": "TypeScript",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -549,15 +549,15 @@ export const aiRepoRadar = {
         "code-review",
         "codex"
       ],
-      "heatScore": 2149,
-      "trendScore": 13864
+      "heatScore": 2150,
+      "trendScore": 13835
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 139466,
-      "forks": 15173,
+      "stars": 139933,
+      "forks": 15190,
       "language": "Unknown",
       "updatedAt": "2026-12-11",
       "topics": [
@@ -567,8 +567,8 @@ export const aiRepoRadar = {
         "design-tokens",
         "figma"
       ],
-      "heatScore": 1900,
-      "trendScore": 13790
+      "heatScore": 1906,
+      "trendScore": 13788
     }
   ]
 };
