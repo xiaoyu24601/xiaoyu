@@ -1,9 +1,9 @@
 export const aiNewsMeta = {
-  "generatedAt": "2026-12-21T05:35:27.796Z",
-  "updateLabel": "2026/12/21 13:35:27",
+  "generatedAt": "2026-12-22T06:41:14.321Z",
+  "updateLabel": "2026/12/22 14:41:14",
   "sourceCount": 5,
-  "itemCount": 24,
-  "repoCount": 50
+  "itemCount": 23,
+  "repoCount": 49
 };
 
 export const aiNewsSources = [
@@ -39,6 +39,19 @@ export const aiNewsSources = [
 
 export const aiNewsItems = [
   {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "source": "Hugging Face Blog",
+    "category": "智能体",
+    "date": "2026-12-21",
+    "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "tags": [
+      "智能体",
+      "技能"
+    ],
+    "score": 84
+  },
+  {
     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
     "source": "Google Research",
     "category": "模型技术",
@@ -50,32 +63,34 @@ export const aiNewsItems = [
       "开发者",
       "模型"
     ],
-    "score": 82
+    "score": 78
   },
   {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "source": "Hugging Face Blog",
-    "category": "智能体",
-    "date": "2026-12-18",
-    "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "tags": [
-      "智能体"
-    ],
-    "score": 74
-  },
-  {
-    "title": "PerfectTed is making AI everyone’s advantage",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "source": "OpenAI News",
-    "category": "智能体",
-    "date": "2026-12-17",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "url": "https://openai.com/business/customer-stories/perfectted",
+    "category": "模型技术",
+    "date": "2026-12-21",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "tags": [
-      "智能体",
-      "开发者"
+      "模型技术",
+      "研究",
+      "模型"
     ],
-    "score": 74
+    "score": 73
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-12-21",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 72
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -88,7 +103,32 @@ export const aiNewsItems = [
       "智能体",
       "研究"
     ],
-    "score": 73
+    "score": 69
+  },
+  {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "source": "Hugging Face Blog",
+    "category": "智能体",
+    "date": "2026-12-18",
+    "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "tags": [
+      "智能体"
+    ],
+    "score": 69
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-12-18",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 67
   },
   {
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -102,33 +142,7 @@ export const aiNewsItems = [
       "研究",
       "技能"
     ],
-    "score": 72
-  },
-  {
-    "title": "From better models to faster inference with Etched",
-    "source": "OpenAI News",
-    "category": "模型技术",
-    "date": "2026-12-18",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
-    "score": 72
-  },
-  {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "source": "Hugging Face Blog",
-    "category": "实用技能",
-    "date": "2026-12-18",
-    "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "tags": [
-      "实用技能",
-      "技能"
-    ],
-    "score": 68
+    "score": 67
   },
   {
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -141,7 +155,7 @@ export const aiNewsItems = [
       "技术工具",
       "开发者"
     ],
-    "score": 67
+    "score": 63
   },
   {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -154,7 +168,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 67
+    "score": 63
   },
   {
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -167,7 +181,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 67
+    "score": 62
   },
   {
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -179,7 +193,7 @@ export const aiNewsItems = [
     "tags": [
       "实用技能"
     ],
-    "score": 66
+    "score": 61
   },
   {
     "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -192,20 +206,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 65
-  },
-  {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "source": "OpenAI News",
-    "category": "AI 编程",
-    "date": "2026-12-16",
-    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "tags": [
-      "AI 编程",
-      "模型"
-    ],
-    "score": 64
+    "score": 61
   },
   {
     "title": "Gemini Decision 2: A frontier decision model",
@@ -218,7 +219,7 @@ export const aiNewsItems = [
       "模型技术",
       "模型"
     ],
-    "score": 61
+    "score": 57
   },
   {
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -227,19 +228,6 @@ export const aiNewsItems = [
     "date": "2026-12-15",
     "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
-    "score": 60
-  },
-  {
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "source": "Hugging Face Blog",
-    "category": "模型技术",
-    "date": "2026-12-15",
-    "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "url": "https://huggingface.co/blog/phonon-small",
     "tags": [
       "模型技术",
       "模型"
@@ -359,22 +347,22 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194239,
-      "forks": 106540,
+      "stars": 194198,
+      "forks": 106517,
       "language": "Rust",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [],
-      "heatScore": 5494,
-      "trendScore": 27155
+      "heatScore": 5493,
+      "trendScore": 27084
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 325846,
-      "forks": 47626,
+      "stars": 326433,
+      "forks": 47670,
       "language": "JavaScript",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -382,17 +370,17 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4846,
-      "trendScore": 26513
+      "heatScore": 4853,
+      "trendScore": 26489
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 274953,
-      "forks": 62856,
+      "stars": 275296,
+      "forks": 62976,
       "language": "Python",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "ai",
         "ai-agent",
@@ -400,15 +388,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4845,
-      "trendScore": 20442
+      "heatScore": 4852,
+      "trendScore": 20455
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 341413,
-      "forks": 30376,
+      "stars": 341973,
+      "forks": 30308,
       "language": "Shell",
       "updatedAt": "2026-12-18",
       "topics": [
@@ -418,17 +406,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4427,
-      "trendScore": 20609
+      "heatScore": 4430,
+      "trendScore": 20589
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 214809,
-      "forks": 61912,
+      "stars": 214921,
+      "forks": 61923,
       "language": "TypeScript",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "ai",
         "apis",
@@ -436,29 +424,29 @@ export const aiRepoRadar = {
         "cli",
         "data-flow"
       ],
-      "heatScore": 4212,
-      "trendScore": 7999
+      "heatScore": 4213,
+      "trendScore": 8000
     },
     {
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 234862,
-      "forks": 32326,
+      "stars": 235155,
+      "forks": 32387,
       "language": "Rust",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [],
-      "heatScore": 3426,
-      "trendScore": 12222
+      "heatScore": 3431,
+      "trendScore": 12225
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188653,
-      "forks": 45769,
+      "stars": 188668,
+      "forks": 45771,
       "language": "Python",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -467,16 +455,16 @@ export const aiRepoRadar = {
         "ai-agent-builder"
       ],
       "heatScore": 3412,
-      "trendScore": 7695
+      "trendScore": 7693
     },
     {
       "name": "ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "stars": 77764,
-      "forks": 60221,
+      "stars": 78335,
+      "forks": 60294,
       "language": "Python",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "topics": [
         "a-stock",
         "ai-agent",
@@ -484,8 +472,8 @@ export const aiRepoRadar = {
         "desktop-app",
         "electron"
       ],
-      "heatScore": 2785,
-      "trendScore": 11097
+      "heatScore": 2793,
+      "trendScore": 11126
     }
   ],
   "rising": [
@@ -493,20 +481,20 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194239,
-      "forks": 106540,
+      "stars": 194198,
+      "forks": 106517,
       "language": "Rust",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [],
-      "heatScore": 5494,
-      "trendScore": 27155
+      "heatScore": 5493,
+      "trendScore": 27084
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 217326,
-      "forks": 12809,
+      "stars": 217909,
+      "forks": 12865,
       "language": "JavaScript",
       "updatedAt": "2026-12-14",
       "topics": [
@@ -516,17 +504,17 @@ export const aiRepoRadar = {
         "claude-code",
         "claude-code-plugin"
       ],
-      "heatScore": 2600,
-      "trendScore": 26740
+      "heatScore": 2608,
+      "trendScore": 26675
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 325846,
-      "forks": 47626,
+      "stars": 326433,
+      "forks": 47670,
       "language": "JavaScript",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -534,15 +522,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4846,
-      "trendScore": 26513
+      "heatScore": 4853,
+      "trendScore": 26489
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 341413,
-      "forks": 30376,
+      "stars": 341973,
+      "forks": 30308,
       "language": "Shell",
       "updatedAt": "2026-12-18",
       "topics": [
@@ -552,17 +540,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4427,
-      "trendScore": 20609
+      "heatScore": 4430,
+      "trendScore": 20589
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 274953,
-      "forks": 62856,
+      "stars": 275296,
+      "forks": 62976,
       "language": "Python",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "ai",
         "ai-agent",
@@ -570,15 +558,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4845,
-      "trendScore": 20442
+      "heatScore": 4852,
+      "trendScore": 20455
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 163297,
-      "forks": 15801,
+      "stars": 163696,
+      "forks": 15833,
       "language": "Python",
       "updatedAt": "2026-12-20",
       "topics": [
@@ -588,17 +576,17 @@ export const aiRepoRadar = {
         "claude-code",
         "code-analysis"
       ],
-      "heatScore": 2160,
-      "trendScore": 15703
+      "heatScore": 2165,
+      "trendScore": 15685
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 143412,
-      "forks": 15440,
+      "stars": 143971,
+      "forks": 15478,
       "language": "Unknown",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-21",
       "topics": [
         "awesome-list",
         "design-md",
@@ -606,17 +594,17 @@ export const aiRepoRadar = {
         "design-tokens",
         "figma"
       ],
-      "heatScore": 1949,
-      "trendScore": 13753
+      "heatScore": 1956,
+      "trendScore": 13757
     },
     {
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 145173,
-      "forks": 21483,
+      "stars": 145327,
+      "forks": 21499,
       "language": "TypeScript",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -624,8 +612,8 @@ export const aiRepoRadar = {
         "code-review",
         "codex"
       ],
-      "heatScore": 2168,
-      "trendScore": 13639
+      "heatScore": 2170,
+      "trendScore": 13611
     }
   ]
 };
@@ -637,21 +625,21 @@ export const aiNewsSummaries = {
     "topItems": []
   },
   "weekly": {
-    "count": 16,
+    "count": 13,
     "topCategory": "模型技术",
     "topItems": [
+      "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "PerfectTed is making AI everyone’s advantage"
+      "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
     ]
   },
   "monthly": {
-    "count": 24,
+    "count": 23,
     "topCategory": "模型技术",
     "topItems": [
+      "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "PerfectTed is making AI everyone’s advantage"
+      "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
     ]
   }
 };
