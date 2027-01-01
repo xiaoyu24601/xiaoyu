@@ -1,8 +1,8 @@
 export const aiNewsMeta = {
-  "generatedAt": "2026-12-31T06:15:25.603Z",
-  "updateLabel": "2026/12/31 14:15:25",
+  "generatedAt": "2027-01-01T06:49:46.242Z",
+  "updateLabel": "2027/1/1 14:49:46",
   "sourceCount": 5,
-  "itemCount": 21,
+  "itemCount": 22,
   "repoCount": 49
 };
 
@@ -39,6 +39,18 @@ export const aiNewsSources = [
 
 export const aiNewsItems = [
   {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "source": "Hugging Face Blog",
+    "category": "智能体",
+    "date": "2026-12-30",
+    "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "tags": [
+      "智能体"
+    ],
+    "score": 77
+  },
+  {
     "title": "Bringing real-time security oversight to AI agents",
     "source": "Google DeepMind",
     "category": "智能体",
@@ -48,32 +60,7 @@ export const aiNewsItems = [
     "tags": [
       "智能体"
     ],
-    "score": 58
-  },
-  {
-    "title": "A Sonnet for Another Machine",
-    "source": "OpenAI News",
-    "category": "智能体",
-    "date": "2026-12-23",
-    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "tags": [
-      "智能体"
-    ],
-    "score": 51
-  },
-  {
-    "title": "Embedding-free topic discovery in Google Shopping",
-    "source": "Google Research",
-    "category": "实用技能",
-    "date": "2026-12-22",
-    "summary": "Machine Intelligence",
-    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-    "tags": [
-      "实用技能",
-      "技能"
-    ],
-    "score": 50
+    "score": 54
   },
   {
     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
@@ -117,6 +104,31 @@ export const aiNewsItems = [
     "score": 50
   },
   {
+    "title": "A Sonnet for Another Machine",
+    "source": "OpenAI News",
+    "category": "智能体",
+    "date": "2026-12-23",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "tags": [
+      "智能体"
+    ],
+    "score": 47
+  },
+  {
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "source": "Google Research",
+    "category": "实用技能",
+    "date": "2026-12-22",
+    "summary": "Machine Intelligence",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "tags": [
+      "实用技能",
+      "技能"
+    ],
+    "score": 46
+  },
+  {
     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "source": "Hugging Face Blog",
     "category": "智能体",
@@ -127,7 +139,7 @@ export const aiNewsItems = [
       "智能体",
       "技能"
     ],
-    "score": 48
+    "score": 44
   },
   {
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -153,18 +165,6 @@ export const aiNewsItems = [
       "模型"
     ],
     "score": 44
-  },
-  {
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "source": "OpenAI News",
-    "category": "模型技术",
-    "date": "2026-12-22",
-    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "tags": [
-      "模型技术"
-    ],
-    "score": 43
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -231,6 +231,18 @@ export const aiNewsItems = [
     "score": 40
   },
   {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-12-22",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "tags": [
+      "模型技术"
+    ],
+    "score": 39
+  },
+  {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "source": "Hugging Face Blog",
     "category": "模型技术",
@@ -268,19 +280,6 @@ export const aiNewsItems = [
       "研究",
       "模型"
     ],
-    "score": 37
-  },
-  {
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "source": "OpenAI News",
-    "category": "模型技术",
-    "date": "2026-12-21",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "url": "https://openai.com/index/gpt-ada-physics",
-    "tags": [
-      "模型技术",
-      "模型"
-    ],
     "score": 36
   },
   {
@@ -308,6 +307,19 @@ export const aiNewsItems = [
       "模型"
     ],
     "score": 36
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "source": "OpenAI News",
+    "category": "模型技术",
+    "date": "2026-12-21",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "tags": [
+      "模型技术",
+      "模型"
+    ],
+    "score": 34
   }
 ];
 
@@ -317,22 +329,22 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194025,
-      "forks": 106275,
+      "stars": 194023,
+      "forks": 106252,
       "language": "Rust",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [],
-      "heatScore": 5483,
-      "trendScore": 26509
+      "heatScore": 5482,
+      "trendScore": 26448
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 332364,
-      "forks": 48342,
+      "stars": 332803,
+      "forks": 48410,
       "language": "JavaScript",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -340,17 +352,17 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4935,
-      "trendScore": 26383
+      "heatScore": 4942,
+      "trendScore": 26356
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278369,
-      "forks": 63969,
+      "stars": 278622,
+      "forks": 64063,
       "language": "Python",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai",
         "ai-agent",
@@ -358,17 +370,17 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4916,
-      "trendScore": 20461
+      "heatScore": 4922,
+      "trendScore": 20401
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 346278,
-      "forks": 30679,
+      "stars": 346649,
+      "forks": 30711,
       "language": "Shell",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai",
         "brainstorming",
@@ -376,17 +388,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4485,
-      "trendScore": 20491
+      "heatScore": 4490,
+      "trendScore": 20473
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 216096,
-      "forks": 62056,
+      "stars": 216176,
+      "forks": 62078,
       "language": "TypeScript",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai",
         "apis",
@@ -394,29 +406,29 @@ export const aiRepoRadar = {
         "cli",
         "data-flow"
       ],
-      "heatScore": 4229,
-      "trendScore": 8020
+      "heatScore": 4231,
+      "trendScore": 8022
     },
     {
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 238092,
-      "forks": 33040,
+      "stars": 238411,
+      "forks": 33101,
       "language": "Rust",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [],
-      "heatScore": 3482,
-      "trendScore": 12238
+      "heatScore": 3487,
+      "trendScore": 12242
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188836,
-      "forks": 45746,
+      "stars": 188857,
+      "forks": 45741,
       "language": "Python",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -425,16 +437,16 @@ export const aiRepoRadar = {
         "ai-agent-builder"
       ],
       "heatScore": 3413,
-      "trendScore": 7670
+      "trendScore": 7668
     },
     {
       "name": "ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "stars": 79157,
-      "forks": 60550,
+      "stars": 79255,
+      "forks": 60584,
       "language": "Python",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2027-01-01",
       "topics": [
         "a-stock",
         "ai-agent",
@@ -442,8 +454,8 @@ export const aiRepoRadar = {
         "desktop-app",
         "electron"
       ],
-      "heatScore": 2810,
-      "trendScore": 11075
+      "heatScore": 2812,
+      "trendScore": 11069
     }
   ],
   "rising": [
@@ -451,22 +463,22 @@ export const aiRepoRadar = {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194025,
-      "forks": 106275,
+      "stars": 194023,
+      "forks": 106252,
       "language": "Rust",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [],
-      "heatScore": 5483,
-      "trendScore": 26509
+      "heatScore": 5482,
+      "trendScore": 26448
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 332364,
-      "forks": 48342,
+      "stars": 332803,
+      "forks": 48410,
       "language": "JavaScript",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -474,15 +486,15 @@ export const aiRepoRadar = {
         "claude-code",
         "developer-tools"
       ],
-      "heatScore": 4935,
-      "trendScore": 26383
+      "heatScore": 4942,
+      "trendScore": 26356
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 222827,
-      "forks": 13286,
+      "stars": 223359,
+      "forks": 13349,
       "language": "JavaScript",
       "updatedAt": "2026-12-14",
       "topics": [
@@ -492,17 +504,17 @@ export const aiRepoRadar = {
         "claude-code",
         "claude-code-plugin"
       ],
-      "heatScore": 2671,
-      "trendScore": 20912
+      "heatScore": 2679,
+      "trendScore": 20864
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 346278,
-      "forks": 30679,
+      "stars": 346649,
+      "forks": 30711,
       "language": "Shell",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai",
         "brainstorming",
@@ -510,17 +522,17 @@ export const aiRepoRadar = {
         "obra",
         "sdlc"
       ],
-      "heatScore": 4485,
-      "trendScore": 20491
+      "heatScore": 4490,
+      "trendScore": 20473
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278369,
-      "forks": 63969,
+      "stars": 278622,
+      "forks": 64063,
       "language": "Python",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "ai",
         "ai-agent",
@@ -528,15 +540,15 @@ export const aiRepoRadar = {
         "anthropic",
         "chatgpt"
       ],
-      "heatScore": 4916,
-      "trendScore": 20461
+      "heatScore": 4922,
+      "trendScore": 20401
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 167268,
-      "forks": 16150,
+      "stars": 167670,
+      "forks": 16181,
       "language": "Python",
       "updatedAt": "2026-12-30",
       "topics": [
@@ -546,15 +558,15 @@ export const aiRepoRadar = {
         "claude-code",
         "code-analysis"
       ],
-      "heatScore": 2211,
-      "trendScore": 15551
+      "heatScore": 2216,
+      "trendScore": 15536
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 149494,
-      "forks": 15810,
+      "stars": 149999,
+      "forks": 15847,
       "language": "Unknown",
       "updatedAt": "2026-12-21",
       "topics": [
@@ -564,17 +576,17 @@ export const aiRepoRadar = {
         "design-tokens",
         "figma"
       ],
-      "heatScore": 2022,
+      "heatScore": 2028,
       "trendScore": 13843
     },
     {
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 146615,
-      "forks": 21584,
+      "stars": 146718,
+      "forks": 21591,
       "language": "TypeScript",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -582,8 +594,8 @@ export const aiRepoRadar = {
         "code-review",
         "codex"
       ],
-      "heatScore": 2186,
-      "trendScore": 13367
+      "heatScore": 2187,
+      "trendScore": 13337
     }
   ]
 };
@@ -595,17 +607,19 @@ export const aiNewsSummaries = {
     "topItems": []
   },
   "weekly": {
-    "count": 0,
-    "topCategory": "技术工具",
-    "topItems": []
+    "count": 1,
+    "topCategory": "智能体",
+    "topItems": [
+      "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data"
+    ]
   },
   "monthly": {
-    "count": 21,
+    "count": 22,
     "topCategory": "模型技术",
     "topItems": [
+      "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
       "Bringing real-time security oversight to AI agents",
-      "A Sonnet for Another Machine",
-      "Embedding-free topic discovery in Google Shopping"
+      "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
     ]
   }
 };
